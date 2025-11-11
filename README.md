@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1>🔐 SMART LOCKING SYSTEM USING ARDUINO AND FACE DETECTION USING OPENCV</h1>
 
 ->> This project demonstrates an intelligent **door locking system** that uses **facial recognition** for secure and contactless access.  
@@ -40,3 +41,6 @@
 You can install them using:
 ```bash
 pip install opencv-python pyserial numpy pyttsx3
+=======
+# SMART-LOCKING-SYSTEM-USING-ARDUINO-AND-FACE-DETECTION-USING-OPENCV
+>>>>>>> 7339d0cf15e136ad04e60a7227c8f69668b21232
