@@ -1,0 +1,364 @@
+{
+  "session_end": "2025-10-27T08:28:09.078500",
+  "total_attempts": 51,
+  "successful_unlocks": 21,
+  "attempts": [
+    {
+      "timestamp": "2025-10-27T08:27:26.386330",
+      "confidence": 70,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:26.718686",
+      "confidence": 69,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:26.749597",
+      "confidence": 69,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:27:33.000119",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:33.048116",
+      "confidence": 69,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:33.094959",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:27:38.761362",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:38.802666",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:38.865415",
+      "confidence": 67,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:27:44.447827",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:44.481641",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:44.513360",
+      "confidence": 69,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:27:50.174958",
+      "confidence": 69,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:50.211700",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:50.243692",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:27:55.899920",
+      "confidence": 70,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:27:55.936221",
+      "confidence": 67,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:27:55.965024",
+      "confidence": 67,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:28:01.622247",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 1
+    },
+    {
+      "timestamp": "2025-10-27T08:28:01.674770",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 2
+    },
+    {
+      "timestamp": "2025-10-27T08:28:01.708906",
+      "confidence": 68,
+      "recognized": true,
+      "face_found": true,
+      "consecutive_success": 3
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.358113",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.406290",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.439364",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.465257",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.490023",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.512867",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.540372",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.569712",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.602002",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.634324",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.666630",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.698354",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.732335",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.763080",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.794736",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.849202",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.875252",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.909711",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.940577",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:07.970977",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.003477",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.036195",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.071528",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.112254",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.133610",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.165458",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.209486",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.245881",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.275633",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    },
+    {
+      "timestamp": "2025-10-27T08:28:08.307011",
+      "confidence": null,
+      "recognized": false,
+      "face_found": false,
+      "consecutive_success": 0
+    }
+  ]
+}
